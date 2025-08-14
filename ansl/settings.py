@@ -139,3 +139,22 @@ STATICFILES_DIRS = [
 ]
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
+
+
+ALLOWED_HOSTS = ['ghlcb.site', 'www.ghlcb.site']
+DEBUG = False
+
+
+import os
+
+DEBUG = False
+ALLOWED_HOSTS = ['ghlcb.site', 'www.ghlcb.site']
+
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+STATIC_URL = '/static/'
+
+MIDDLEWARE = [
+    'django.middleware.security.SecurityMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware',  # add this
+    ...
+]
